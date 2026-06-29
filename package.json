@@ -1,0 +1,38 @@
+{
+  "name": "heroui-vue-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "HeroUI Vue - Vue 3 port of HeroUI component library",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "build:pkg": "turbo run build --filter='./packages/*'",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "version:bump": "bumpp --recursive --commit --push --tag",
+    "changeset": "changeset",
+    "changeset:version": "changeset version",
+    "changeset:publish": "changeset publish",
+    "format": "prettier --write \"**/*.{ts,tsx,vue,css,md,json}\" --ignore-path .prettierignore",
+    "add:component": "node scripts/add-component.mjs"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.12",
+    "@vue/test-utils": "^2.4.11",
+    "bumpp": "^10.1.1",
+    "happy-dom": "^20.10.4",
+    "playwright": "^1.61.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.4",
+    "tw-animate-css": "^1.2.9",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

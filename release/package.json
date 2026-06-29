@@ -1,0 +1,60 @@
+{
+  "name": "vba-heroui-vue",
+  "version": "0.1.0",
+  "description": "Beautiful, accessible, customizable Vue 3 components — a Vue port of HeroUI, built on Reka UI + Tailwind CSS v4",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles": "./dist/styles/index.css",
+    "./styles/*": "./dist/styles/*",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "reka-ui": "^2.2.0",
+    "@vueuse/core": "^12.7.0",
+    "tw-animate-css": "^1.2.9"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@internationalized/date": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "ui",
+    "components",
+    "component-library",
+    "tailwindcss",
+    "tailwind",
+    "heroui",
+    "reka-ui",
+    "accessible",
+    "design-system"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/vba-heroui-vue"
+  },
+  "homepage": "https://github.com/your-org/vba-heroui-vue"
+}

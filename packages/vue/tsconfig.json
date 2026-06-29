@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "skipLibCheck": true,
+    "noEmit": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@heroui-vue/core": ["../core/src/index.ts"],
+      "@heroui-vue/styles": ["../styles/src/index.css"]
+    }
+  },
+  "include": ["src/**/*", "env.d.ts"]
+}

@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "vba-heroui-vue": ["../../packages/vue/src/index.ts"],
+      "@heroui-vue/core": ["../../packages/core/src/index.ts"],
+      "@heroui-vue/styles": ["../../packages/styles/src/index.css"]
+    }
+  },
+  "include": ["src/**/*"]
+}
